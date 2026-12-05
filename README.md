@@ -1,10 +1,10 @@
 <div align="center">
-    <h1>SlowOnARocket</h1>
+    <h1>JustSLow</h1>
 </div>
 
 **Go and Python developer Self Taught Dev**
 
-Currently building **[Saturn Launcher](https://github.com/swarties/SaturnLauncher)** a lightweight, ad-free, blazingly fast Minecraft launcher. 
+Currently building **[JADM](https://github.com/JustSlowww/jadm)** a lightweight, download manager
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -17,8 +17,8 @@ Currently building **[Saturn Launcher](https://github.com/swarties/SaturnLaunche
 ---
 
 ### What I'm working on currently
-
-- **[Aerocrest](https://github.com/SlowOnARocketTM/Aerocrest)** Working on my first ever big solo project. A Hosting Panel with its own daemon and custom panel build using go, chi and templ
+- **[JADM](https://github.com/JustSlowww/jadm)** A Lightweight go, fyne and grab download manager similar to fdm or jdownloader.
+- **[Aerocrest](https://github.com/SlowOnARocketTM/Aerocrest)** Working on my first ever big solo project. A Hosting Panel with its own daemon and custom panel build using go, chi and html/template ( CURRENTLY ON PAUSE )
 
 ### Completed Projects
 
