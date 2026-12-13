@@ -1,5 +1,5 @@
 <div align="center">
-    <h1>JustSLow</h1>
+    <h1>JustSlow</h1>
 </div>
 
 **Go and Python developer Self Taught Dev**
