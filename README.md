@@ -4,7 +4,7 @@
 
 **Go and Python developer Self Taught Dev**
 
-Currently building **[JADM](https://github.com/JustSlowww/jadm)** a lightweight, download manager
+Currently building **[YATC](https://github.com/JustSlowww/yatc)** A Lightweight go bittorrent client library
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
