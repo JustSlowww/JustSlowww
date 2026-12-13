@@ -17,7 +17,7 @@ Currently building **[JADM](https://github.com/JustSlowww/jadm)** a lightweight,
 ---
 
 ### What I'm working on currently
-- **[JADM](https://github.com/JustSlowww/jadm)** A Lightweight go, fyne and grab download manager similar to fdm or jdownloader.
+- **[YATC](https://github.com/JustSlowww/yatc)** A Lightweight go bittorrent client library
 - **[Aerocrest](https://github.com/SlowOnARocketTM/Aerocrest)** Working on my first ever big solo project. A Hosting Panel with its own daemon and custom panel build using go, chi and html/template ( CURRENTLY ON PAUSE )
 
 ### Completed Projects
